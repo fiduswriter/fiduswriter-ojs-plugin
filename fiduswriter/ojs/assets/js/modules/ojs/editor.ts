@@ -1,3 +1,5 @@
+import {COMMENT_ONLY_ROLES, READ_ONLY_ROLES} from "@fiduswriter/editor"
+import {contributorInputPlugin} from "@fiduswriter/editor/state_plugins/index"
 import {
     Dialog,
     activateWait,
@@ -5,9 +7,7 @@ import {
     deactivateWait,
     post,
     postJson
-} from "../common"
-import {COMMENT_ONLY_ROLES, READ_ONLY_ROLES} from "../editor"
-import {contributorInputPlugin} from "../editor/state_plugins"
+} from "fwtoolkit"
 import {reviewContributorPlugin} from "./contributor_state_plugin"
 import {SendDocSubmission} from "./submit_doc"
 import {

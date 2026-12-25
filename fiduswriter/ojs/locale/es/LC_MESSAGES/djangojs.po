@@ -3,201 +3,197 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Fidus Writer OJS\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-14 13:28+0000\n"
+"POT-Creation-Date: 2026-12-19 06:51+0000\n"
 "Language: es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "X-Generator: POEditor.com\n"
 
-#: ojs/static/js/modules/ojs/admin.js:57
+#: assets/js/modules/ojs/admin.ts:57
 msgid "Provide a URL for the OJS server and the key to access it."
-msgstr "Proporcione una URL para el servidor OJS y la llave para acceder a él."
+msgstr ""
+"Proporcione una URL para el servidor OJS y la llave para acceder a él."
 
-#: ojs/static/js/modules/ojs/admin.js:96
+#: assets/js/modules/ojs/admin.ts:96
 msgid "Editor"
 msgstr "Editor"
 
-#: ojs/static/js/modules/ojs/admin.js:100
+#: assets/js/modules/ojs/admin.ts:100
 msgid "Register"
 msgstr "Registrar"
 
-#: ojs/static/js/modules/ojs/admin.js:109
+#: assets/js/modules/ojs/admin.ts:109
 msgid "Could not connect to OJS server."
 msgstr "No se pudo conectar con el servidor OJS."
 
-#: ojs/static/js/modules/ojs/admin.js:126
+#: assets/js/modules/ojs/admin.ts:126
 msgid "Editor and journal name need to be filled out."
 msgstr "El nombre del editor y la revista deben completarse."
 
-#: ojs/static/js/modules/ojs/admin.js:134
+#: assets/js/modules/ojs/admin.ts:134
 msgid "Editor needs to be the ID number of the editor user."
 msgstr "El editor debe ser el número ID del usuario del editor."
 
-#: ojs/static/js/modules/ojs/admin.js:148
+#: assets/js/modules/ojs/admin.ts:148
 msgid "Journal saved."
 msgstr "Revista guardada."
 
-#: ojs/static/js/modules/ojs/admin.js:152
+#: assets/js/modules/ojs/admin.ts:152
 msgid "Journal already present on server."
 msgstr "La revista ya existe en el servidor."
 
-#: ojs/static/js/modules/ojs/admin.js:161
+#: assets/js/modules/ojs/admin.ts:161
 msgid "Could not save journal. Please check form."
 msgstr "No se pudo guardar la revista. Por favor revise el formulario."
 
-#: ojs/static/js/modules/ojs/editor.js:40
+#: assets/js/modules/ojs/editor.ts:40
 msgid "Could not obtain submission info."
 msgstr "No se pudo obtener la información de envío."
 
-#: ojs/static/js/modules/ojs/editor.js:72
-#: ojs/static/js/modules/ojs/editor.js:74
+#: assets/js/modules/ojs/editor.ts:72 assets/js/modules/ojs/editor.ts:74
 msgid "Submit to journal"
 msgstr "Enviar a la revista"
 
-#: ojs/static/js/modules/ojs/editor.js:136
+#: assets/js/modules/ojs/editor.ts:136
 msgid "Submit"
 msgstr "Enviar"
 
-#: ojs/static/js/modules/ojs/editor.js:165
+#: assets/js/modules/ojs/editor.ts:165
 msgid "Firstname, lastname and abstract are obligatory fields!"
 msgstr "¡Nombre, apellido y resumen son campos obligatorios!"
 
-#: ojs/static/js/modules/ojs/editor.js:202
+#: assets/js/modules/ojs/editor.ts:202
 msgid "Complete missing information and choose journal"
 msgstr "Complete la información faltante y elija la revista"
 
-#: ojs/static/js/modules/ojs/editor.js:225
-#: ojs/static/js/modules/ojs/editor.js:249
-#: ojs/static/js/modules/ojs/editor.js:323
+#: assets/js/modules/ojs/editor.ts:225 assets/js/modules/ojs/editor.ts:249
+#: assets/js/modules/ojs/editor.ts:323
 msgid "Send"
 msgstr "Enviar"
 
-#: ojs/static/js/modules/ojs/editor.js:239
-#: ojs/static/js/modules/ojs/editor.js:263
+#: assets/js/modules/ojs/editor.ts:239 assets/js/modules/ojs/editor.ts:263
 msgid "Submit revision"
 msgstr "Reenviar"
 
-#: ojs/static/js/modules/ojs/editor.js:274
+#: assets/js/modules/ojs/editor.ts:274
 msgid "Editors are informed."
 msgstr "Los editores están informados."
 
-#: ojs/static/js/modules/ojs/editor.js:278
+#: assets/js/modules/ojs/editor.ts:278
 msgid "Updates could not be submitted."
 msgstr "No se pudieron enviar actualizaciones."
 
-#: ojs/static/js/modules/ojs/editor.js:288
+#: assets/js/modules/ojs/editor.ts:288
 msgid "Resubmission successful"
 msgstr "Reenvío exitoso"
 
-#: ojs/static/js/modules/ojs/editor.js:292
-#: ojs/static/js/modules/ojs/editor.js:379
+#: assets/js/modules/ojs/editor.ts:292 assets/js/modules/ojs/editor.ts:379
 msgid "Review could not be submitted."
 msgstr "No se pudo enviar la revisión."
 
-#: ojs/static/js/modules/ojs/editor.js:340
+#: assets/js/modules/ojs/editor.ts:340
 msgid "Leave your messages for editor and authors"
 msgstr "Deja tus mensajes para el editor y los autores"
 
-#: ojs/static/js/modules/ojs/editor.js:363
+#: assets/js/modules/ojs/editor.ts:363
 msgid "Fill out all fields before submitting!"
 msgstr "¡Complete todos los campos antes de enviar!"
 
-#: ojs/static/js/modules/ojs/editor.js:375
+#: assets/js/modules/ojs/editor.ts:375
 msgid "Review submitted"
 msgstr "Revisión enviada"
 
-#: ojs/static/js/modules/ojs/submit_doc.js:51
+#: assets/js/modules/ojs/submit_doc.ts:51
 msgid "Article submitted"
 msgstr "Artículo enviado"
 
-#: ojs/static/js/modules/ojs/submit_doc.js:53
+#: assets/js/modules/ojs/submit_doc.ts:53
 msgid "Article could not be submitted."
 msgstr "No se pudo enviar el artículo."
 
-#: ojs/static/js/modules/ojs/templates.js:12
+#: assets/js/modules/ojs/templates.ts:12
 msgid "Submission information"
 msgstr "Información de envío"
 
-#: ojs/static/js/modules/ojs/templates.js:16
+#: assets/js/modules/ojs/templates.ts:16
 msgid "Journal"
 msgstr "Revista"
 
-#: ojs/static/js/modules/ojs/templates.js:34
+#: assets/js/modules/ojs/templates.ts:34
 msgid "Abstract"
 msgstr "Resumen"
 
-#: ojs/static/js/modules/ojs/templates.js:41
+#: assets/js/modules/ojs/templates.ts:41
 msgid "Corresponding author"
 msgstr "Autor correspondiente"
 
-#: ojs/static/js/modules/ojs/templates.js:45
+#: assets/js/modules/ojs/templates.ts:45
 msgid "First name"
 msgstr "Nombre"
 
-#: ojs/static/js/modules/ojs/templates.js:51
+#: assets/js/modules/ojs/templates.ts:51
 msgid "Last name"
 msgstr "Apellido"
 
-#: ojs/static/js/modules/ojs/templates.js:56
+#: assets/js/modules/ojs/templates.ts:56
 msgid "Affiliation"
 msgstr "Afiliación"
 
-#: ojs/static/js/modules/ojs/templates.js:60
+#: assets/js/modules/ojs/templates.ts:60
 msgid "Webpage"
 msgstr "Página web"
 
-#: ojs/static/js/modules/ojs/templates.js:67
+#: assets/js/modules/ojs/templates.ts:67
 msgid ""
 "By pressing the submit button your resubmission will be sent to the journal"
 msgstr "Al presionar el botón de enviar su reenvío será enviado a la revista"
 
-#: ojs/static/js/modules/ojs/templates.js:68
-#: ojs/static/js/modules/ojs/templates.js:85
+#: assets/js/modules/ojs/templates.ts:68 assets/js/modules/ojs/templates.ts:85
 msgid "Be aware that this action cannot be undone!"
 msgstr "¡Tenga en cuenta que esta acción no se puede deshacer!"
 
-#: ojs/static/js/modules/ojs/templates.js:71
+#: assets/js/modules/ojs/templates.ts:71
 msgid "Message for editor"
 msgstr "Mensaje para el editor"
 
-#: ojs/static/js/modules/ojs/templates.js:73
+#: assets/js/modules/ojs/templates.ts:73
 msgid "Message for editor and authors"
 msgstr "Mensaje para el editor y los autores"
 
-#: ojs/static/js/modules/ojs/templates.js:75
+#: assets/js/modules/ojs/templates.ts:75
 msgid "Recommendation"
 msgstr "Recomendación"
 
-#: ojs/static/js/modules/ojs/templates.js:77
+#: assets/js/modules/ojs/templates.ts:77
 msgid "Choose One"
 msgstr "Elige uno"
 
-#: ojs/static/js/modules/ojs/templates.js:78
+#: assets/js/modules/ojs/templates.ts:78
 msgid "Accept Submission"
 msgstr "Aceptar envío"
 
-#: ojs/static/js/modules/ojs/templates.js:79
+#: assets/js/modules/ojs/templates.ts:79
 msgid "Revisions Required"
 msgstr "Revisiones requeridas"
 
-#: ojs/static/js/modules/ojs/templates.js:80
+#: assets/js/modules/ojs/templates.ts:80
 msgid "Resubmit for Review"
 msgstr "Reenviar para revisión"
 
-#: ojs/static/js/modules/ojs/templates.js:81
+#: assets/js/modules/ojs/templates.ts:81
 msgid "Resubmit Elsewhere"
 msgstr "Reenviar a otro lugar"
 
-#: ojs/static/js/modules/ojs/templates.js:82
+#: assets/js/modules/ojs/templates.ts:82
 msgid "Decline Submission"
 msgstr "Rechazar envío"
 
-#: ojs/static/js/modules/ojs/templates.js:83
+#: assets/js/modules/ojs/templates.ts:83
 msgid "See Comments"
 msgstr "Ver comentarios"
 
 #~ msgid "Cannot find Fidus Writer user corresponding to email: "
 #~ msgstr ""
-#~ "No se puede encontrar el usuario de Fidus Writer correspondiente al "
-#~ "correo electrónico: "
+#~ "No se puede encontrar el usuario de Fidus Writer correspondiente al correo "
+#~ "electrónico: "

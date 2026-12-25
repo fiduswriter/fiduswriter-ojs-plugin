@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "fiduswriter-ojs"
 description = "A Fidus Writer plugin to connect to OJS."
-version = "4.1.0"
+version = "5.0.0a1"
 readme = "README.md"
 license = "AGPL-3.0-or-later"
 authors = [
@@ -26,7 +26,7 @@ dynamic = ["dependencies"]
 
 [project.urls]
 homepage = "https://www.fiduswriter.org/ojs-integration/"
-repository = "https://github.com/fiduswriter/fiduswriter-ojs/"
+repository = "https://github.com/fiduswriter/fiduswriter-ojs-plugin/"
 
 [tool.setuptools.dynamic]
 dependencies = {file = "requirements.txt"}
